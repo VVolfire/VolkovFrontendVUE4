@@ -130,7 +130,7 @@ watch(isDarkMode, (newValue) => {
 // Загрузка данных и темы
 onMounted(async () => {
   try {
-    const response = await fetch('/VueJs_4/data.json')
+    const response = await fetch('/work4/data.json')
     users.value = await response.json()
   } catch (error) {
     console.error('Ошибка загрузки данных:', error)
